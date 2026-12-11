@@ -106,7 +106,7 @@ contactForm.addEventListener('submit', async (e) => {
 
     if (!res.ok) {
       const err = await res.json().catch(() => ({}));
-      throw new Error(err.detail || 'Something went wrong. Please try again.');
+      throw new Error(err.message || err.detail || 'Something went wrong. Please try again.');
     }
 
     showStatus('Message sent! We\'ll be in touch soon.', 'success');
