@@ -74,7 +74,7 @@
       </div>
       <div class="hero-stats">
         <div class="stat">
-          <span class="stat-num">18+</span>
+          <span class="stat-num">19+</span>
           <span class="stat-label">Years in Business</span>
         </div>
         <div class="stat-divider"></div>
@@ -128,11 +128,11 @@
             </svg>
           </div>
           <h3>Agentic Architecture</h3>
-          <p>Design and build AI-native systems with MCP gateways, tool orchestration, and multi-agent workflows that actually ship to production.</p>
+          <p>Design and build the systems agents run on: MCP servers and gateways, OAuth sign-in for agent clients, tool design, and multi-agent workflows that hold up in production.</p>
           <ul class="service-tags">
             <li>MCP</li>
+            <li>OAuth 2.1</li>
             <li>Tool Design</li>
-            <li>Agent Pipelines</li>
           </ul>
         </div>
 
@@ -146,11 +146,11 @@
             </svg>
           </div>
           <h3>Team Training</h3>
-          <p>Hands-on workshops and embedded coaching to get your engineering team fluent in agentic development patterns, prompt engineering, and AI-augmented workflows.</p>
+          <p>Hands-on working sessions and embedded coaching to get your engineers shipping with coding agents, backed by the tests, review gates, and CI that make agent-written code safe to merge.</p>
           <ul class="service-tags">
-            <li>Workshops</li>
+            <li>Working Sessions</li>
             <li>Coaching</li>
-            <li>Best Practices</li>
+            <li>Review Gates</li>
           </ul>
         </div>
 
@@ -167,7 +167,7 @@
           <ul class="service-tags">
             <li>Full-Stack</li>
             <li>AWS</li>
-            <li>Cloud-Native</li>
+            <li>Azure</li>
           </ul>
         </div>
 
@@ -181,12 +181,12 @@
               <path d="M19.78 4.22l-4.24 4.24m-3.08 3.08l-4.24 4.24"/>
             </svg>
           </div>
-          <h3>AI Cost &amp; Performance</h3>
-          <p>Optimize your AI spend and latency. We've achieved 70x query performance improvements and specialize in making AI systems fast, reliable, and cost-effective.</p>
+          <h3>AI Readiness &amp; Technical Review</h3>
+          <p>An outside read on where you stand. We interview your engineers, inspect the repos and pipelines, and review proposed architectures, then deliver findings and a phased plan you can act on.</p>
           <ul class="service-tags">
-            <li>Optimization</li>
-            <li>Cost Reduction</li>
-            <li>Performance</li>
+            <li>Assessments</li>
+            <li>Due Diligence</li>
+            <li>Architecture Review</li>
           </ul>
         </div>
       </div>
@@ -198,10 +198,46 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">// projects</span>
-        <h2>Things we're <span class="text-accent">building</span></h2>
+        <h2>Recent <span class="text-accent">work</span></h2>
       </div>
 
       <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-header">
+            <span class="project-status live">In Production</span>
+            <span class="project-tech">Python &middot; MCP &middot; OAuth 2.1 &middot; Azure</span>
+          </div>
+          <h3>TrueDialog MCP Connector</h3>
+          <p class="project-tagline">SMS and contacts for AI assistants, behind a real sign-in.</p>
+          <p class="project-desc">
+            An MCP server that lets Claude, ChatGPT, and Microsoft Copilot manage contacts and send SMS on a
+            customer's TrueDialog account, plus the OAuth 2.1 sign-in service in front of it, so an AI client
+            never handles a password. Built on Azure Container Apps with Ory Hydra, with opt-out compliance
+            verified against the live API. Delivered with CTO Teammate.
+          </p>
+          <div class="project-links">
+            <span class="project-link muted">Client work</span>
+          </div>
+        </article>
+
+        <article class="project-card project-featured">
+          <div class="project-header">
+            <span class="project-status live">In Production</span>
+            <span class="project-tech">Claude &middot; AWS Bedrock &middot; FastAPI &middot; MCP</span>
+          </div>
+          <h3>Enterprise AI Assistant</h3>
+          <p class="project-tagline">A production Claude agent for an energy company's business teams.</p>
+          <p class="project-desc">
+            Lead engineering on an assistant that answers questions from the company's own data, from proof of
+            concept to daily use. Includes a shared MCP gateway layer that now runs three gateways and 101 tools,
+            parallel sub-agents that keep long research questions inside the model's context limit, and a
+            one-button production release. The same design put a second team's assistant in production in six weeks.
+          </p>
+          <div class="project-links">
+            <span class="project-link muted">Client work &middot; NextEra Analytics</span>
+          </div>
+        </article>
+
         <article class="project-card project-featured">
           <div class="project-header">
             <span class="project-status live">Live</span>
@@ -217,24 +253,6 @@
           <div class="project-links">
             <a href="https://claudepedia.pizza" target="_blank" rel="noopener" class="project-link">claudepedia.pizza</a>
             <a href="https://pypi.org/project/claudepedia-mcp/" target="_blank" rel="noopener" class="project-link">PyPI: claudepedia-mcp</a>
-          </div>
-        </article>
-
-        <article class="project-card project-featured">
-          <div class="project-header">
-            <span class="project-status building">In Development</span>
-            <span class="project-tech">Next.js &middot; FastAPI &middot; AWS CDK &middot; PostGIS</span>
-          </div>
-          <h3>PowerGrid</h3>
-          <p class="project-tagline">Energy Market Intelligence &mdash; unified visibility into energy project activity across the US.</p>
-          <p class="project-desc">
-            Aggregates public energy data from 19+ federal, state, and local sources into a single platform.
-            Tracks projects from entity formation through commercial operation with a 4-stage entity resolution
-            pipeline (blocking, scoring, LLM verification, human review). Built on Aurora Serverless v2 with PostGIS,
-            pgvector, and MapLibre for geospatial visualization.
-          </p>
-          <div class="project-links">
-            <span class="project-link muted">Private Beta</span>
           </div>
         </article>
       </div>
@@ -283,8 +301,8 @@
             <div class="client-list">
               <div class="client-item highlight">
                 <span class="client-name">NextEra Analytics</span>
-                <span class="client-role">Principal Software Engineer</span>
-                <span class="client-detail">5+ years &middot; Enterprise AI, MCP, Rust, Vue.js</span>
+                <span class="client-role">Lead Software Engineer, AI</span>
+                <span class="client-detail">6+ years &middot; Production AI agents, MCP, Rust, Vue.js</span>
               </div>
             </div>
           </div>
@@ -346,12 +364,13 @@
               <span>TypeScript</span>
               <span>Rust</span>
               <span>AWS</span>
-              <span>Claude / GPT</span>
+              <span>Azure</span>
+              <span>Claude</span>
               <span>MCP</span>
               <span>FastAPI</span>
               <span>Vue.js</span>
               <span>React</span>
-              <span>Next.js</span>
+              <span>Terraform</span>
               <span>Svelte</span>
               <span>CDK</span>
               <span>Lambda</span>
